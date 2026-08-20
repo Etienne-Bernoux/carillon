@@ -82,7 +82,7 @@ ce qu'il faut asserter, parce qu'un recyclage mal fermé est une fuite infinie.
 | G3 | Une bille lâchée à la main revient à son origine, sur un temps de la grille | ✅ 3 tests + scénario `rythme` |
 | G4 | Le recyclage ne fuit pas | ✅ 4 tests + navigateur : 320 billes max, `droppedSteps` à 0 après 180 s et 60 billes recyclées |
 | G5 | Le motif est périodique d'une mesure à la suivante | ⏳ **non fait** |
-| G6 | Aucun écrêtage (rendu hors ligne) | ⏳ **non fait** — demande d'extraire la construction de voix sur `BaseAudioContext` |
+| G6 | Aucun écrêtage (rendu hors ligne) | ✅ **livré à l'US8** — la construction de voix a été extraite sur `BaseAudioContext`, et la mesure hors ligne a révélé que les quatre instruments écrêtaient (crête 1,38 à 1,45) faute d'un limiteur réglé. *Entrée corrigée le 2026-08-20 : elle est restée « non fait » neuf mois après l'avoir été, parce qu'un plan clos n'est pas relu.* |
 | G7 | Un changement de tempo ne produit ni rafale ni silence | ✅ et c'est **la** propriété qui distingue une échéance recalculée d'une échéance cumulée (voir ci-dessous) |
 | G8 | Aucune régression | ✅ 11 scénarios verts, 152 assertions, 0 erreur console, 120 fps à 316 billes |
 
