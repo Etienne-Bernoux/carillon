@@ -88,6 +88,14 @@ Pièges déjà connus (issus des règles cortex, à ne pas réapprendre) :
   destiné à l'œil se dimensionne en le regardant, puis se mesure — dans cet ordre. Et sa mesure exige un
   **contrôle propre** : les premiers pixels « rouges » comptés venaient d'une barre grave à l'écran, pas
   du liseré.
+- **Devant un défaut jugé à l'usage, lire le plan de l'US qui l'a livré avant son code.** Le code dit ce
+  qui *est* ; le plan dit ce qui a été **échangé contre quoi**, et ce qui restait en réserve. Payé à
+  l'US18 : deux « incohérences » du compositeur d'airs étaient en fait les deux concessions consignées qui
+  avaient acheté la convergence (1/40 → 19/20), avec trois leviers de rattrapage nommés dans le même
+  paragraphe — dont un encore intact. J'ai d'abord conclu à un bug et je l'ai annoncé : c'était faux.
+  Corollaire de rédaction : une concession s'écrit **avec ses leviers de rattrapage**, même quand on ne
+  compte pas s'en servir. Corollaire de vérification : **un plan clos n'est pas relu, donc il ment** — le
+  plan de l'US7 a porté « G6 non fait » pendant neuf mois après que l'US8 l'ait livré.
 - **Deux mesures qui se suivent doivent être indépendantes, sinon la preuve dépend de la charge.** Payé à
   l'US17 : « ce timbre produit des notes » était mesuré cinq fois de suite sans libérer les créneaux de
   polyphonie entre les salves — le budget compte les voix depuis l'horloge audio, que `advance()` ne fait
